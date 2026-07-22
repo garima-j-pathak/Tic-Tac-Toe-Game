@@ -74,8 +74,8 @@ tic-tac-toe/
 ├── tic_tac_toe.css
 ├── tic_tac_toe.js
 │
-└── images/
-    └── screenshot.png
+└── screenshot.png
+    
 ```
 
 ---
